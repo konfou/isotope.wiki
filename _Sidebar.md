@@ -1,0 +1,1 @@
+[Home](Home) is the text of the [game's homepage](http://isotope.sourceforge.net/) whereas the rest of wiki pages are the [documentation](http://isotope.sourceforge.net/doc.html) found through a link on that homepage. All pictures are hosted on Sourceforge. Project was developed by [Edumetrics](http://www.edumetrics.org/).
